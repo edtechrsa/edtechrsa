@@ -1,16 +1,13 @@
-## Hi there 👋
+# EDTECH RSA 🌍
 
-<!--
-**edtechrsa/edtechrsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**EDTECH RSA** is a pan-African online study group dedicated to exploring digital education.  
+We learn together from platforms like [Coursera](https://www.coursera.org), [DeepLearning.AI](https://www.deeplearning.ai), and [Simplilearn](https://www.simplilearn.com), building tech skills across AI, data science, cloud computing, and more.
 
-Here are some ideas to get you started:
+Open to learners anywhere in Africa, our mission is community-driven growth, knowledge sovereignty, and accessible education for all.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+📌 Learn more at [Study Group Africa Blog](https://studygroupafrica.wordpress.com/)  
+📺 Watch us grow on [YouTube](https://www.youtube.com/@EDTECHRSA)
+
+🧠 “Reclaim learning. Reimagine futures.”
